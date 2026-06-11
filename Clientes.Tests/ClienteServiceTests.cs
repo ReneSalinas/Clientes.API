@@ -37,7 +37,10 @@ namespace Clientes.Tests
             Assert.Single(resultado);
             Assert.Equal("Juan", resultado[0].Nombre);
         }
-
+        /// <summary>
+        /// Por si no se hace el cmbio
+        /// </summary>
+        /// <returns></returns>
         [Fact]
         public async Task Crear_DebeLlamarAlRepository()
         {
@@ -49,7 +52,7 @@ namespace Clientes.Tests
 
             var clienteDto = new ClienteDto
             {
-                Nombre = "Maria",
+                Nombre = "Maria PURUEBA JKUANITA",
                 Correo = "PRUEBAMARIA@GMAIL.COM"
             };
             await service.Crear(clienteDto);
